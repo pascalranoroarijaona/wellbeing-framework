@@ -1,6 +1,6 @@
 {
   "kind": 1040,
-  "created_at": 1798074472,
+  "created_at": 1798105655,
   "tags": [
     [
       "x",
@@ -13,6 +13,6 @@
   ],
   "content": "D-Trinity Proof of Provenance via GitHub Actions",
   "pubkey": "929b62d1d54090b224f6e73f31e78ebe76df5e3822f891a4a542343dba8eed51",
-  "id": "8419bae6e88902c5e20f27ee877955e1c32f9d3c2dd87f15a7b87b73ccfe9b15",
-  "sig": "cb432c7465b17b390d4e194fdac8e8dba650f5d6c9298a6412565b901e9d7634d4a080e8b5ba4b899498f9f9350ebc7141a1b06a026a9f31a658bdee15e00afe"
+  "id": "9a514cad95346eeb627fd533d6dde2dd17913e5d630762ed8896189d5b21726e",
+  "sig": "c031d7e987cd7cbc3b223a332889d4afdbfe838b2aee3c0277fd6360a115d9bc7b93eeaf63d5e46dc302f3b45a5175b87658054617bb721d4d77d20be4c37ddd"
 }
